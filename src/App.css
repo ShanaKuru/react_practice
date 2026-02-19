@@ -1,0 +1,173 @@
+.page {
+  height: 100vh;           
+  background: #eadfdf;
+  display: flex;            
+  justify-content: center;          
+  align-items: center;             
+  position: relative;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+  position: absolute;         
+  top: 30px;
+  left: 45px;
+  display: flex;             
+  align-items: center;         
+  gap: 10px;                        
+  
+}
+
+.header-logo {   
+  padding: 6px 10px;
+  }
+
+.header-text {
+  font-size: 18px;
+  font-weight: 600;                   
+  color: #492550;
+}
+
+.container {
+  background-color: white;
+  width: 300px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;  
+}
+
+.container-logo {
+  background: #eadfdf;
+  display: inline-block;
+  padding: 10px 14px;
+  margin-bottom: 10px;                  
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  text-align: justify;
+  margin-bottom: 15px;
+  width: 100%;                      
+  box-sizing: border-box;          
+}
+
+.form-group label {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.required {
+  color: red;
+  font-weight: bold;
+}
+
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  font-size: 12px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #492550;               
+}
+
+.forgot {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.forgot a {
+  font-size: 12px;
+  color: #492550;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn {
+  width: 100%;
+  background: #492550;
+  color: white;
+  padding: 10px;
+  border: none;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 5px;
+  
+}
+
+.btn:hover {
+  background: #7a4f82;
+}
+
+.signup {
+  font-size: 12px;
+}
+
+.signup a {
+  color: #492550;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+/*Verification Page*/
+
+.code-inputs {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.code-inputs input {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #d1d5db;
+  text-align: center;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.code-inputs input:focus {
+  border-color: #492550;
+  box-shadow: 0 0 0 2px rgba(37, 60, 139, 0.15);
+}
+
+
+.btn2 {
+  width: 100%;
+  padding: 10px;
+  background: white;
+  border: 1px solid #492550;
+  color: #492550;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn2:hover {
+  background: #f3f4f6;
+}
+
+.resend-text {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #666;
+}
+
+.resend-text span {
+  color: #492550;
+  cursor: pointer;
+}
